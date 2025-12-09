@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Builder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI-Powered Resume Builder</h1>
+        <form id="resumeForm">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="text" name="phone" placeholder="Phone" required>
+            <textarea name="summary" placeholder="Professional Summary"></textarea>
+            <textarea name="skills" placeholder="Skills (comma separated)"></textarea>
+            <textarea name="experience" placeholder="Experience"></textarea>
+            <textarea name="projects" placeholder="Projects"></textarea>
+            <textarea name="education" placeholder="Education"></textarea>
+
+            <label>Choose Template:</label>
+            <select name="templateType">
+                <option value="modern">Modern</option>
+                <option value="simple">Simple</option>
+                <option value="professional">Professional</option>
+            </select>
+
+            <button type="submit">Generate Resume</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
